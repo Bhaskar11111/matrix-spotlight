@@ -1,0 +1,14 @@
+
+:root{
+    --x:200px;
+    --y:200px;
+}
+
+#overlay
+{
+background: radial-gradient(circle 350px at var(--x) var(--y), rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.964));
+}
+h1
+{
+    mix-blend-mode: multiply;
+}
